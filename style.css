@@ -1,0 +1,191 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+#skills{
+    background: #164e85;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.hero-section {
+    min-height: 100vh;
+    padding-top: 90px;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.hero-section h1 {
+    font-size: 52px;
+    font-weight: 800;
+}
+
+.hero-section h2 {
+    font-size: 26px;
+    color: #dbeafe;
+}
+
+.hero-section p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #e2e8f0;
+}
+
+.hero-card {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.hero-card ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.hero-card li {
+    margin-bottom: 10px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+.section-subtitle {
+    color: #64748b;
+    font-size: 18px;
+}
+
+.section-text {
+    color: #475569;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.skill-card,
+.experience-card,
+.project-card,
+.cert-card {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover,
+.experience-card:hover,
+.project-card:hover,
+.cert-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.14);
+}
+
+.skill-card h4,
+.experience-card h4,
+.project-card h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+.skill-card p,
+.project-card p {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.experience-card h6 {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+    color: #475569;
+}
+
+.experience-card li {
+    margin-bottom: 8px;
+}
+
+.project-card .badge {
+    margin-right: 6px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    padding: 8px 10px;
+}
+
+.cert-card {
+    text-align: center;
+    font-weight: 600;
+    color: #0f172a;
+    height: 100%;
+}
+
+.contact-section {
+    padding: 80px 0;
+    background: #0f172a;
+    color: white;
+}
+
+.contact-section .section-title {
+    color: white;
+}
+
+.footer {
+    background: #020617;
+    color: #94a3b8;
+    padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        text-align: center;
+        padding-top: 120px;
+        padding-bottom: 70px;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .hero-section h2 {
+        font-size: 22px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .btn-lg {
+        display: block;
+        width: 100%;
+        margin-bottom: 12px;
+    }
+}
