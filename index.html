@@ -1,308 +1,100 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Md Farhad Gazi | IT Support Portfolio</title>
-    <!-- Your Custom CSS -->
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-   
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Md Farhad Gazi | IT Support &amp; Systems | Sydney</title>
+<meta name="description" content="Sydney IT support engineer with onsite experience at Eli Lilly. Microsoft 365, Intune, Entra ID and hands-on Azure and Cisco projects.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f9fc;color:#11243b;font:17px/1.6 system-ui,sans-serif}
+.wrap{width:min(1120px,89%);margin:auto}
+header,nav,.links,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:23px 0;font-size:15px}
+a{color:inherit;font-weight:600;text-underline-offset:5px}
+header a{text-decoration:none}
+a:hover,summary:hover{text-decoration:underline;color:#174bc4}
+.logo{font-size:24px;font-weight:850;letter-spacing:-1px}
+.logo span,small,summary{color:#174bc4}
+.dark{background:#10233e;color:white}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:3%;padding:clamp(56px,7vw,105px) 0}
+small{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+.dark small,.dark a:hover{color:#88e3d6}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.14;letter-spacing:-.045em}
+h1{font-size:clamp(42px,6vw,76px);margin:14px 0}
+h2{font-size:clamp(34px,4vw,48px);margin:8px 0 30px}
+h3{font-size:24px}
+p,ul{color:#486079;margin:13px 0 0;max-width:64ch}
+.dark p{color:#d1ddec;max-width:53ch;margin-top:22px}
+.dark .role{font-size:clamp(21px,2vw,28px);font-weight:550;color:#a9c7ff;line-height:1.35;margin-top:0;letter-spacing:-.02em}
+.links{margin-top:32px;font-size:16px}
+.links .primary{background:#88e3d6;color:#10233e;border-radius:8px;padding:13px 20px;text-decoration:none}
+.links .primary:hover{background:white;color:#10233e}
+svg{width:100%;display:block}
+section{padding:65px 0;border-bottom:1px solid #ccd6e0;overflow-wrap:anywhere}
+article{display:grid;grid-template-columns:29% 1fr;gap:5%;padding:30px 0;border-top:1px solid #ccd6e0}
+article:last-child{padding-bottom:0}
+article small{display:block;margin-top:10px;font-size:12px}
+ul{padding-left:20px}li+li{margin-top:7px}li::marker{color:#174bc4}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid>div{padding:28px;background:white;border:1px solid #ccd6e0;border-radius:14px}
+.grid small+h3{margin-top:10px}
+details{margin-top:20px;border-top:1px solid #ccd6e0;padding-top:14px}
+summary{cursor:pointer;font-weight:600;font-size:16px}
+@media(max-width:800px){.hero,.grid,article{grid-template-columns:1fr;gap:20px}svg{max-width:320px;margin:auto}nav{gap:15px}header{gap:12px;padding:16px 0}section{padding:44px 0}body{font-size:16px}}
+@media(max-width:540px){svg{display:none}nav{width:100%;justify-content:space-between;font-size:14px;gap:5px}.grid>div{padding:21px}.links{gap:16px;font-size:15px}.hero{padding:48px 0}}
+</style>
 </head>
-<body>
-
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#home">Farhad Portfolio</a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-7">
-                    <p class="text-uppercase text-info fw-bold mb-2">Sydney, Australia</p>
-                    <h1>Md Farhad Gazi</h1>
-                    <h2 class="mb-4">IT Support | Networking | Cloud Support</h2>
-                    <p>
-                        I am an IT professional with hands-on experience in IT support, networking,
-                        Azure, Linux, Docker, web systems testing, and customer-facing troubleshooting.
-                        I enjoy solving real technical issues and supporting users with practical solutions.
-                    </p>
-
-                    <div class="mt-4">
-                        <a href="#projects" class="btn btn-primary btn-lg me-2">View Projects</a>
-                        <a href="files/Resume_Farhad Gazi.pdf" target="_blank" class="btn btn-outline-light btn-lg">Download Resume</a>
-                    </div>
-                </div>
-
-                <div class="col-lg-5 mt-5 mt-lg-0">
-                    <div class="hero-card">
-                        <h4 class="fw-bold">Current Career Focus</h4>
-                        <ul>
-                            <li>IT Support / Desktop Support</li>
-                            <li>Junior Network Engineer</li>
-                            <li>Cloud Support / Systems Support</li>
-                            <li>Entry-level Infrastructure Support</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section-padding">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-9 text-center">
-                    <h2 class="section-title">About Me</h2>
-                    <p class="section-text">
-                        I am a final-semester Master of IT student in Australia with practical experience
-                        in IT support, networking, field support, web systems testing, and cloud labs.
-                        My background includes troubleshooting user issues, supporting connectivity problems,
-                        testing web systems, and building hands-on technical projects.
-                    </p>
-                    <p class="section-text">
-                        My goal is to build a strong career in IT Support, Networking, Cloud Support,
-                        and eventually Site Reliability Engineering.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section-padding bg-sucess">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title">Technical Skills</h2>
-                <p class="section-subtitle">Skills I can use in IT support, networking, and cloud roles.</p>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-3">
-                    <div class="skill-card h-100">
-                        <h4>IT Support</h4>
-                        <p>Windows 10/11, Microsoft 365, Outlook, Teams, hardware and software troubleshooting, remote support, and ticketing.</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-                    <div class="skill-card h-100">
-                        <h4>Networking</h4>
-                        <p>LAN/WAN, VLANs, routing, switching, Wi-Fi basics, Cisco Packet Tracer, and basic firewall/VPN understanding.</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-                    <div class="skill-card h-100">
-                        <h4>Cloud & Systems</h4>
-                        <p>Azure VM, Linux, Docker, Nginx, Prometheus, Grafana, basic server deployment, and monitoring practice.</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-                    <div class="skill-card h-100">
-                        <h4>Security & Testing</h4>
-                        <p>OWASP ZAP, Playwright testing, web application scanning, basic vulnerability reporting, and documentation.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section-padding">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title">Experience</h2>
-                <p class="section-subtitle">Relevant practical experience for IT support and infrastructure roles.</p>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-lg-6">
-                    <div class="experience-card h-100">
-                        <h4>IT Intern / Web Systems & Network Support</h4>
-                        <h6>StudyNet Pty Ltd</h6>
-                        <p class="text-muted">2026</p>
-                        <ul>
-                            <li>Tested web systems and supported internal application access.</li>
-                            <li>Assisted with troubleshooting connectivity issues affecting users and systems.</li>
-                            <li>Used Playwright and OWASP ZAP for testing and security scanning.</li>
-                            <li>Documented findings, risks, and technical recommendations.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="col-lg-6">
-                    <div class="experience-card h-100">
-                        <h4>Field IT Support / Network Installation Experience</h4>
-                        <h6>NCR / On-site Support Experience</h6>
-                        <p class="text-muted">Previous experience</p>
-                        <ul>
-                            <li>Assisted with router installation, cabling, and wire management.</li>
-                            <li>Coordinated with network engineers during field deployments.</li>
-                            <li>Supported basic desktop, network, and hardware troubleshooting tasks.</li>
-                            <li>Worked in customer-facing environments with a practical support approach.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section-padding bg-light">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title">Projects</h2>
-                <p class="section-subtitle">Projects that show my hands-on technical skills.</p>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-md-6">
-                    <div class="project-card h-100">
-                        <h4>Azure Linux VM Monitoring Lab</h4>
-                        <p>
-                            Built an Ubuntu Azure VM and deployed Nginx, Prometheus, and Grafana using Docker
-                            to practise cloud hosting, monitoring, and service availability.
-                        </p>
-                        <div class="mb-3">
-                            <span class="badge bg-primary">Azure</span>
-                            <span class="badge bg-secondary">Linux</span>
-                            <span class="badge bg-success">Docker</span>
-                            <span class="badge bg-dark">Grafana</span>
-                        </div>
-                        <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
-                    </div>
-                </div>
-
-                <div class="col-md-6">
-                    <div class="project-card h-100">
-                        <h4>Cisco Packet Tracer Enterprise Network Lab</h4>
-                        <p>
-                            Designed and configured VLANs, trunks, inter-VLAN routing, DHCP, SSH,
-                            EtherChannel, port security, and IPv6 support.
-                        </p>
-                        <div class="mb-3">
-                            <span class="badge bg-primary">Cisco</span>
-                            <span class="badge bg-secondary">VLAN</span>
-                            <span class="badge bg-success">Routing</span>
-                            <span class="badge bg-dark">IPv6</span>
-                        </div>
-                        <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
-                    </div>
-                </div>
-
-                <div class="col-md-6">
-                    <div class="project-card h-100">
-                        <h4>OWASP ZAP Web Security Scan</h4>
-                        <p>
-                            Performed web application security testing, reviewed alerts, and prepared
-                            plain-English mitigation notes for security risks.
-                        </p>
-                        <div class="mb-3">
-                            <span class="badge bg-primary">OWASP ZAP</span>
-                            <span class="badge bg-secondary">Security Testing</span>
-                            <span class="badge bg-success">Reporting</span>
-                        </div>
-                        <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
-                    </div>
-                </div>
-
-                <div class="col-md-6">
-                    <div class="project-card h-100">
-                        <h4>UniScrape Course Data Tool</h4>
-                        <p>
-                            Built a Python and Streamlit tool to collect course and provider information
-                            from education websites with progress tracking and structured output.
-                        </p>
-                        <div class="mb-3">
-                            <span class="badge bg-primary">Python</span>
-                            <span class="badge bg-secondary">Streamlit</span>
-                            <span class="badge bg-success">Playwright</span>
-                            <span class="badge bg-dark">Web Scraping</span>
-                        </div>
-                        <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="section-padding">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title">Certifications & Learning</h2>
-                <p class="section-subtitle">Certifications and skills I am building for my IT career.</p>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="cert-card">
-                        Microsoft Azure Fundamentals / AZ-900
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="cert-card">
-                        Cisco CCNA Learning Path
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="cert-card">
-                        ITIL Foundation Future Target
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container text-center">
-            <h2 class="section-title">Contact Me</h2>
-            <p class="mb-4">
-                I am open to IT Support, Desktop Support, Junior Network Engineer, Cloud Support,
-                and entry-level infrastructure roles in Sydney.
-            </p>
-
-            <p><strong>Email:</strong> farhad.gazi9963@gmail.com</p>
-            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/farhad-gazi" target="_blank" class="text-decoration-underline">Md Farhad Gazi</a></p>
-            <p><strong>GitHub:</strong> <a href="https://github.com/farhadgazi" target="_blank" class="text-decoration-underline">Farhad Gazi</a></p>
-
-            <a href="mailto:farhad.gazi9963@gmail.com" class="btn btn-primary mt-3">Email Me</a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer text-center">
-        <p class="mb-0">© 2026 Md Farhad Gazi. All Rights Reserved.</p>
-    </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+<body id="home">
+<header class="wrap"><a class="logo" href="#home" aria-label="Farhad Gazi home">FG<span>.</span></a>
+<nav aria-label="Main"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="dark"><div class="wrap hero">
+<div id="about"><small>Sydney, Australia</small>
+<h1>Md Farhad Gazi</h1>
+<p class="role">IT Support &amp; End User Computing</p>
+<p>I support people and devices onsite at Eli Lilly in Sydney. I help new starters get set up, troubleshoot Microsoft 365 access and manage Windows laptops and iPhones.</p>
+<div class="links"><a class="primary" href="#experience">My experience ↓</a><a href="#projects">Explore projects</a></div></div>
+<svg viewBox="0 0 440 380" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#577495"/></pattern>
+<g id="layer" stroke="#92bcff" stroke-width="2">
+<path fill="#193d73" d="M84 146v26l136 72 136-72v-26Z"/>
+<path fill="#295790" d="M84 146l136-72 136 72-136 72Z"/>
+<path d="M220 218v26M106 169l43 23"/><path stroke="#84efdc" stroke-width="5" stroke-dasharray="1 10" d="M313 182l25-13"/></g></defs>
+<rect width="440" height="380" fill="url(#dots)" opacity=".52"/>
+<g stroke="#88e3d6" stroke-width="2"><path d="M220 210v104l-83 44H44M220 314l83 44h93M84 212l-56-30V90M356 212l56-30V90"/>
+<circle cx="28" cy="85" r="5"/><circle cx="412" cy="85" r="5"/><circle cx="39" cy="358" r="5"/><circle cx="401" cy="358" r="5"/></g>
+<use href="#layer" y="62"/><use href="#layer"/><use href="#layer" y="-62"/>
+<g stroke="#88e3d6" stroke-width="3"><path d="M220 52v34l-45 23m45-23 45 23"/><g fill="#10233e"><circle cx="220" cy="52" r="10"/><circle cx="175" cy="109" r="10"/><circle cx="265" cy="109" r="10"/></g></g></svg>
+</div></div>
+<section class="wrap" id="experience"><small>01 / Work history</small><h2>Experience</h2>
+<article><div><h3>Eli Lilly</h3><small>Sep 2026 – Present</small></div>
+<div><h3>End User Onsite Support Engineer</h3><p>Contract · Sydney, NSW</p>
+<ul><li>Handle walk-up requests and ServiceNow tickets, from Outlook sign-in problems to meeting room audio and video issues.</li>
+<li>Prepare Windows laptops with SCCM, Intune and Windows Autopilot. Track asset tags, issue devices and organise replacements.</li>
+<li>Manage accounts, groups and licences in Microsoft Entra ID. Help users restore access when Microsoft Authenticator or MFA setup fails.</li>
+<li>Resolve shared mailbox permissions, SharePoint access and OneDrive sync issues. Reset and update iPhones for reassignment.</li></ul></div></article>
+<article><div><h3>StudyNet Pty Ltd</h3><small>Feb – Jun 2026</small></div>
+<div><h3>IT Support Intern</h3><p>Helped staff troubleshoot connectivity, VoIP and application access. Tested web workflows with Playwright and documented OWASP ZAP findings for the development team.</p></div></article>
+<article><div><h3>NCR</h3><small>Field support</small></div>
+<div><h3>Network installation &amp; desktop support</h3><p>Worked alongside network engineers to install routers, organise cabling and troubleshoot hardware and connectivity issues at customer sites.</p></div></article></section>
+<section class="wrap" id="skills"><small>02 / Technical skills</small><h2>What I support</h2><div class="grid">
+<div><h3>Microsoft 365 &amp; identity</h3><p>Entra ID, Exchange Online, Outlook, Teams, OneDrive and SharePoint. I check permissions, group membership and authentication when users lose access.</p></div>
+<div><h3>Endpoint management</h3><p>Windows 10 and 11, Intune, SCCM, Autopilot, Apple Business Manager and Jamf. I prepare devices for new starters and manage returns and replacements.</p></div>
+<div><h3>Service desk</h3><p>ServiceNow, remote support and onsite troubleshooting. I record symptoms and steps taken so the next engineer can pick up an escalation.</p></div>
+<div><h3>Networking</h3><p>I troubleshoot wired and wireless connections onsite. In Cisco Packet Tracer, I configure VLANs, routing, DHCP and IPv6.</p></div></div></section>
+<section class="wrap" id="projects"><small>03 / Hands-on work</small><h2>Selected projects</h2><div class="grid">
+<div><small>Azure · Linux · Docker</small><h3>Monitoring an Azure VM</h3><p>I deployed a web server and monitoring tools on an Ubuntu virtual machine in Azure.</p><details><summary>How the services fit together</summary><p>I ran Nginx, Prometheus and Grafana in Docker containers. Nginx served the web content, Prometheus collected metrics and Grafana displayed them so I could follow changes over time.</p></details></div>
+<div><small>Cisco · Packet Tracer</small><h3>Building a segmented network</h3><p>I designed a virtual office network with separate VLANs and configured routing between them.</p><details><summary>Network configuration</summary><p>I configured trunk links to carry multiple VLANs, bundled switch links with EtherChannel and used DHCP for address assignment. I also set up SSH, switch port security and IPv6.</p></details></div>
+<div><small>Python · Streamlit</small><h3>UniScrape course data tool</h3><p>I built a tool to collect course and provider information from education websites.</p><details><summary>How the tool works</summary><p>The Streamlit interface shows collection progress while the Python code gathers course details and organises the results into consistent fields for comparison.</p></details></div>
+<div><small>OWASP ZAP · Reporting</small><h3>Web security review</h3><p>I turned automated scan alerts into plain-English notes for a technical team.</p><details><summary>What I documented</summary><p>I reviewed the alerts, described the potential impact of each issue and suggested steps the team could take to reduce the risk.</p></details></div></div></section>
+<section class="wrap" id="certifications"><small>04 / Education</small><h2>Macquarie University</h2>
+<h3>Master of Information Technology (Networking)</h3><p>Completed in 2026 · Sydney, Australia</p>
+<p>My next focus is Microsoft endpoint administration (MD-102), PowerShell and Azure administration.</p></section>
+<section class="dark" id="contact"><div class="wrap"><small>05 / Contact</small><h2>Get in touch</h2>
+<p>I’m interested in IT support, managed services and junior systems administration roles across Australia.</p>
+<div class="links"><a class="primary" href="mailto:farhadgazi9963@gmail.com">farhadgazi9963@gmail.com</a><a href="mailto:farhadgazi9963@gmail.com?subject=Resume%20request">Request résumé</a><a href="https://www.linkedin.com/in/md-farhad-gazi-5756b41ba/">LinkedIn ↗</a><a href="https://github.com/FarhadGazi">GitHub ↗</a></div></div></section>
+</main>
+<footer class="wrap">© 2026 Md Farhad Gazi<a href="#home">Back to top ↑</a></footer>
+</body></html>
